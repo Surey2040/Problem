@@ -100,3 +100,4 @@ Word Ladder
 Word Break II
 Construct Binary Tree from Inorder and Postorder Traversal
 Pascal's Triangle
+Minimum Depth of Binary Tree
